@@ -1,4 +1,4 @@
-# Chicago Immigrant Settlement & Housing Pressure (2015-2024)
+# Immigrant Shifts as a Housing Demand Signal
 
 **Live Dashboard:** [https://bcoppage-ic.github.io/chicago-immigrant-housing/](https://bcoppage-ic.github.io/chicago-immigrant-housing/) | **Status:** Completed (Nov 2026)
 
